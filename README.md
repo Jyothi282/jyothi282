@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Jyothi Bhavani 👋
 
-<!--
-**Jyothi282/jyothi282** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a developer passionate about building responsive web applications and practical solutions using modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 What I'm Currently Working On
+- Building frontend applications with **React.js and JavaScript**.
+- Developing backend functionality using **Laravel and PHP**.
+- Integrating REST APIs and working with databases.
+- Improving my skills in full-stack development.
+
+### 🛠️ Technologies I Work With
+- **Frontend:** React.js, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap
+- **Backend:** PHP, Laravel
+- **Database:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Postman
+
+### 📫 How to Reach Me
+- **Email:** jyothibhavaniadurthi@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/jyothi-bhavani/
+- **GitHub:** https://github.com/Jyothi282/jyothi282
+
+---
+
+*Always learning, building, and improving.* 🚀
